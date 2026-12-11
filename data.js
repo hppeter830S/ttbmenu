@@ -934,6 +934,15 @@ const MENU = [
    },
    {
     "n": {
+     "fr": "Pommes de terre sautées",
+     "en": "pan-fried potatoes",
+     "ki": "Isote",
+     "sw": "viazi sote"
+    },
+    "p": "7,000 BIF"
+   },
+   {
+    "n": {
      "fr": "Banane Naturel",
      "en": "Plantain",
      "ki": "Igitoke",

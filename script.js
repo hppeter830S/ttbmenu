@@ -3,7 +3,7 @@
    How it works: ONE page. We keep the chosen language in a variable (lang),
    and every time something changes we "render" the page again in that language. */
 
-const PHONE = '25768857061';            // WhatsApp number (country code, no + sign)
+const PHONE = '25779580769';            // WhatsApp number (country code, no + sign)
 const $ = (s) => document.querySelector(s);   // short helper: $('#app') = getElementById-like
 
 /* ---------- 1. TRANSLATIONS (edit texts here; one block per language) ---------- */
@@ -26,15 +26,15 @@ const T = {
     msgOrder:(n)=>`Hello TTB, I would like to order 1x ${n} (Table/Delivery: ________)`,
     msgRes:(f)=>`Hello TTB, I would like to reserve a table.\nName: ${f.name}\nPeople: ${f.people}\nEvent: ${f.event}\nDate: ${f.date} at ${f.time}\nWhatsApp: ${f.phone}`,
     msgSvc:(n)=>`Hello TTB, I am interested in: ${n}` },
-  ki: { reserve:'Gufata', service:'Serivisi', gallery:'Amafoto', search:'Shakisha ikiribwa…', explore:'Raba', cats:'amoko',
-    food:'Ibiribwa', drinks:'Ibinyobwa', back:'Subira inyuma', order:'Tumako', items:'ibintu', none:'Nta kibonetse',
+  ki: { reserve:'Gufata', service:'Serivisi', gallery:'Amafoto', search:'Rondera ibifungurwa…', explore:'Raba', cats:'amoko',
+    food:'Ibifungurwa', drinks:'Ibinyobwa', back:'Subira inyuma', order:'Tumako', items:'ibintu', none:'Nta kibonetse',
     reserveSub:'Hitamo igihe, tuzogushimangira kuri WhatsApp.', people:'Umubare w’abantu', name:'Izina',
     date:'Itariki', time:'Isaha', event:'Ikiboneka', confirm:'Emeza', events:['Inama','Isabukuru','Ubukwe','Ifunguro','Ibindi'],
     serviceSub:'Hitamo serivisi ushaka.', contact:'Twandikire', follow:'Dukurikire', hours:'Burimunsi 6h00 – ijoro',
     about:'Ibiribwa, ibinyobwa, ibirori n’imyidagaduro mu mutima w’Uburundi.',
     msgOrder:(n)=>`Amahoro TTB, ndashaka gutumako 1x ${n} (Ameza/Ahantu: ________)`,
     msgRes:(f)=>`Amahoro TTB, ndashaka gufata ameza.\nIzina: ${f.name}\nAbantu: ${f.people}\nIkiboneka: ${f.event}\nItariki: ${f.date} saa ${f.time}\nWhatsApp: ${f.phone}`,
-    msgSvc:(n)=>`Amahoro TTB, ndashimikiye: ${n}` },
+    msgSvc:(n)=>`Amahoro TTB, ndashaka iyi service yo kwiyarurira, Mwombwira vyinshi biyerekeye?: ${n}` },
   sw: { reserve:'Weka nafasi', service:'Huduma', gallery:'Picha', search:'Tafuta chakula…', explore:'Gundua', cats:'makundi',
     food:'Chakula', drinks:'Vinywaji', back:'Rudi', order:'Agiza', items:'vitu', none:'Hakuna matokeo',
     reserveSub:'Chagua muda, tutathibitisha kwa WhatsApp.', people:'Idadi ya watu', name:'Jina',
@@ -64,9 +64,9 @@ const CT = {
   en: { add:'Add', cart:'My cart', empty:'Your cart is empty.', room:'Room', table:'Table', total:'Total', clear:'Clear cart',
     send:'Order on WhatsApp', pick:'Choose the room and table to order.',
     msgCart:(l,t,r,n)=>`Hello TTB, I would like to order:\n\n${l.join('\n')}\n\nTotal: ${t}\nRoom: ${r}\nTable: ${n}` },
-  ki: { add:'Ongera', cart:'Panier', empty:'Panier irimwo ubusa.', room:'Icumba', table:'Ameza', total:'Yose hamwe', clear:'Ruhuza',
-    send:'Tuma itegeko kuri WhatsApp', pick:'Hitamo icumba n’ameza kugira utumize.',
-    msgCart:(l,t,r,n)=>`Amahoro TTB, ndashaka gutumako :\n\n${l.join('\n')}\n\nYose hamwe : ${t}\nIcumba : ${r}\nAmeza : ${n}` },
+  ki: { add:'Ongera', cart:'Panier', empty:'Panier irimwo ubusa.', room:'Sare', table:'Ameza', total:'Yose hamwe', clear:'Futa panier',
+    send:'Tuma itegeko kuri WhatsApp', pick:'Hitamo Sare n’ameza kugira utumize.',
+    msgCart:(l,t,r,n)=>`Amahoro TTB, ndashaka gutumako :\n\n${l.join('\n')}\n\nYose hamwe : ${t}\nSare : ${r}\nAmeza : ${n}` },
   sw: { add:'Ongeza', cart:'Kikapu changu', empty:'Kikapu chako ki tupu.', room:'Chumba', table:'Meza', total:'Jumla', clear:'Futa kikapu',
     send:'Agiza kwa WhatsApp', pick:'Chagua chumba na meza ili kuagiza.',
     msgCart:(l,t,r,n)=>`Habari TTB, nataka kuagiza :\n\n${l.join('\n')}\n\nJumla : ${t}\nChumba : ${r}\nMeza : ${n}` }
@@ -83,11 +83,11 @@ const CT_MORE = {
     shot:'After sending your order, send a screenshot of the payment message in the same WhatsApp chat.', paynow:'Pay now' },
   ki: { hello:'Amahoro TTB, ndashaka gutumako :', tnone:'ntivyavuzwe', cname:'Izina', ccontact:'Itumanaho', payment:'Kwishura', mcode:'Kode y’umucuruzi',
     ref:'Nimero y’ihererekanya', paid:'Narishuye', copy:'Kopora', receiver:'Uwakira', cashname:'Kuri caisse', cashinfo:'Urashobora kwishura kuri caisse.',
-    cashmsg:'kuri caisse (ntiyishuwe)', opt:'si ngombwa', pick:'Hitamo icumba, wandike izina n’itumanaho, hanyuma uburyo bwo kwishura.',
+    cashmsg:'kuri caisse (ntiyishuwe)', opt:'si ngombwa', pick:'Hitamo Sare, wandike izina n’itumanaho, hanyuma uburyo bwo kwishura.',
     shot:'Umaze kurungika itegeko, rungika ifoto y’ubutumwa bwo kwishura muri iyo WhatsApp imwe.', paynow:'Ishura ubu' },
   sw: { hello:'Habari TTB, nataka kuagiza :', tnone:'haijabainishwa', cname:'Jina', ccontact:'Mawasiliano', payment:'Malipo', mcode:'Namba ya mfanyabiashara',
     ref:'Namba ya muamala', paid:'Nimelipa', copy:'Nakili', receiver:'Mpokeaji', cashname:'Kwa cashier', cashinfo:'Unaweza kulipa kwa cashier.',
-    cashmsg:'kwa cashier (bado haijalipwa)', opt:'si lazima', pick:'Chagua chumba, andika jina na mawasiliano, kisha njia ya malipo.',
+    cashmsg:'kwa cashier (bado haijalipwa)', opt:'si lazima', pick:'Chagua Sare, andika jina na mawasiliano, kisha njia ya malipo.',
     shot:'Baada ya kutuma oda, tuma picha ya ujumbe wa malipo kwenye mazungumzo yaleyale ya WhatsApp.', paynow:'Lipa sasa' }
 };
 Object.keys(CT_MORE).forEach((l) => Object.assign(CT[l], CT_MORE[l]));
@@ -120,9 +120,9 @@ function renderPay() {                         // draws the method buttons and t
 
 // The 3 rooms (each has tables 1 to 20)
 const ROOMS = [
-  { en:'Main Room', fr:'Grande salle', ki:'Icumba kinini', sw:'Chumba Kikuu' },
-  { en:'Small Room', fr:'Petite salle', ki:'Icumba gitoyi', sw:'Chumba Kidogo' },
-  { en:'TV Room', fr:'Salle avec écran TV', ki:'Icumba c’ishusho ya TV', sw:'Chumba cha TV' }
+  { en:'Main Room', fr:'Grande salle', ki:'Sare nini', sw:'Chumba Kikuu' },
+  { en:'Small Room', fr:'Petite salle', ki:'Sare ntoyi', sw:'Chumba Kidogo' },
+  { en:'TV Room', fr:'Salle avec écran TV', ki:'Sare irimwo Tereviziyo', sw:'Chumba cha TV' }
 ];
 // Give every dish an id and a numeric price ("20,000 BIF" -> 20000). ALL[id] finds a dish quickly.
 const ALL = [];
