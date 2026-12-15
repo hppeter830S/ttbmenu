@@ -674,10 +674,10 @@ const MENU = [
   "items": [
    {
     "n": {
-     "fr": "Omelette Naturelle",
-     "en": "Plain Omelette",
-     "ki": "Umurete naturere",
-     "sw": "Mayai ya Kawaida"
+     "fr": "Omelette Naturelle + pain",
+     "en": "Plain Omelette + Bread",
+     "ki": "Umurete naturere + umukate",
+     "sw": "Mayai ya Kawaida + Mkate"
     },
     "p": "7,000 BIF"
    },
