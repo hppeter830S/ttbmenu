@@ -683,6 +683,15 @@ const MENU = [
    },
    {
     "n": {
+     "fr": "Omelette aux frites",
+     "en": "Chips omelette",
+     "ki": "Umurete w'ifiriti",
+     "sw": "Chipsi mayai"
+    },
+    "p": "9,000 BIF"
+   },
+   {
+    "n": {
      "fr": "Omelette Oignon",
      "en": "Onion Omelette",
      "ki": "Umurete n'Ibitunguru",
