@@ -683,64 +683,64 @@ const MENU = [
    },
    {
     "n": {
-     "fr": "Omelette aux frites",
-     "en": "Chips omelette",
-     "ki": "Umurete w'ifiriti",
-     "sw": "Chipsi mayai"
+     "fr": "Omelette aux frites + pain",
+     "en": "Chips omelette + bread",
+     "ki": "Umurete w'ifiriti + umukate",
+     "sw": "Chipsi mayai + mkate"
     },
     "p": "9,000 BIF"
    },
    {
     "n": {
-     "fr": "Omelette Oignon",
-     "en": "Onion Omelette",
-     "ki": "Umurete n'Ibitunguru",
-     "sw": "Mayai ya Vitunguu"
+     "fr": "Omelette Oignon + pain",
+     "en": "Onion Omelette + Bread",
+     "ki": "Umurete n'Ibitunguru + umukate",
+     "sw": "Mayai ya Vitunguu + Mkate"
     },
     "p": "9,000 BIF"
    },
    {
     "n": {
-     "fr": "Omelette Tomate",
-     "en": "Tomato Omelette",
-     "ki": "Umurete n'Itomate",
-     "sw": "Mayai ya Nyanya"
+     "fr": "Omelette Tomate + pain",
+     "en": "Tomato Omelette + Bread",
+     "ki": "Umurete n'Itomate + umukate",
+     "sw": "Mayai ya Nyanya + Mkate"
     },
     "p": "9,000 BIF"
    },
    {
     "n": {
-     "fr": "Omelette Oignon Tomate",
-     "en": "Onion & Tomato Omelette",
-     "ki": "Umurete n'ibitunguru n'itomate",
-     "sw": "Mayai Vitunguu Nyanya"
+     "fr": "Omelette Oignon Tomate + pain",
+     "en": "Onion & Tomato Omelette + Bread",
+     "ki": "Umurete n'ibitunguru n'itomate + umukate",
+     "sw": "Mayai Vitunguu Nyanya + Mkate"
     },
     "p": "10,000 BIF"
    },
    {
     "n": {
-     "fr": "Omelette Fromage",
-     "en": "Cheese Omelette",
-     "ki": "Umurete n'Ifromage",
-     "sw": "Mayai ya Jibini"
+     "fr": "Omelette Fromage + pain",
+     "en": "Cheese Omelette + Bread",
+     "ki": "Umurete n'Ifromage + umukate",
+     "sw": "Mayai ya Jibini + Mkate"
     },
     "p": "12,000 BIF"
    },
    {
     "n": {
-     "fr": "Omelette Champignon",
-     "en": "Mushroom Omelette",
-     "ki": "Umurete n'Ibizinu",
-     "sw": "Mayai ya Uyoga"
+     "fr": "Omelette Champignon + pain",
+     "en": "Mushroom Omelette + Bread",
+     "ki": "Umurete n'Ibizinu + umukate",
+     "sw": "Mayai ya Uyoga + Mkate"
     },
     "p": "10,000 BIF"
    },
    {
     "n": {
-     "fr": "Omelette Mixte",
-     "en": "Mixed Omelette",
-     "ki": "Umurete uvanze",
-     "sw": "Mayai Mchanganyiko"
+     "fr": "Omelette Mixte + pain",
+     "en": "Mixed Omelette + Bread",
+     "ki": "Umurete uvanze + umukate",
+     "sw": "Mayai Mchanganyiko + Mkate"
     },
     "p": "13,000 BIF"
    }
@@ -801,10 +801,10 @@ const MENU = [
   "items": [
    {
     "n": {
-     "fr": "Sandwich Omelette",
-     "en": "Omelette Sandwich",
-     "ki": "Sandwichi y'Umurete",
-     "sw": "Sandwich ya Mayai"
+     "fr": "Sandwich Omelette + pain",
+     "en": "Omelette Sandwich + Bread",
+     "ki": "Sandwichi y'Umurete + umukate",
+     "sw": "Sandwich ya Mayai + Mkate"
     },
     "p": "9,000 BIF"
    },

@@ -3,7 +3,7 @@
    How it works: ONE page. We keep the chosen language in a variable (lang),
    and every time something changes we "render" the page again in that language. */
 
-const PHONE = '25779580769';            // WhatsApp number (country code, no + sign)
+const PHONE = '25777544572';            // WhatsApp number (country code, no + sign)
 const $ = (s) => document.querySelector(s);   // short helper: $('#app') = getElementById-like
 
 /* ---------- 1. TRANSLATIONS (edit texts here; one block per language) ---------- */
@@ -93,9 +93,9 @@ const CT_MORE = {
 Object.keys(CT_MORE).forEach((l) => Object.assign(CT[l], CT_MORE[l]));
 
 // The 2 WhatsApp numbers for orders and bookings: one is picked at random for each order
-const NUMBERS = ['25767464004', '25779014493'];
+const NUMBERS = ['25777544572', '25777544572'];
 const pickNo = () => NUMBERS[Math.floor(Math.random() * NUMBERS.length)];
-const fmtNo = (n) => `+${n.slice(0, 3)} ${n.slice(3, 5)} ${n.slice(5, 7)} ${n.slice(7, 9)} ${n.slice(9)}`;   // 25767464004 -> +257 67 46 40 04
+const fmtNo = (n) => `+${n.slice(0, 3)} ${n.slice(3, 5)} ${n.slice(5, 7)} ${n.slice(7, 9)} ${n.slice(9)}`;   // 25777544572 -> +257 77 54 45 72
 const waTo = (num, msg) => `https://wa.me/${num}?text=${encodeURIComponent(msg)}`;
 // Payment methods (no "code" = pay at the cashier)
 const PAYS = [
